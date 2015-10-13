@@ -1,2 +1,2 @@
 ### Cookbook
-* [[twitter feed]]
+* [[Twitter feed]]
